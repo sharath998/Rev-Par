@@ -3,7 +3,7 @@
 // ═══════════════════════════════════════════════════════════════════════════
 
 export const appConfig = {
-  // Cancellation fee = 1 day's room charge (configurable)
+  // Cancellation fee = 1 night room charge (configurable)
   cancellationFeeDays: 1,
   
   // Offer validity duration (1 hour = 3600 seconds)

@@ -1,5 +1,29 @@
 export const hotels = [
   {
+    id: 7,
+    name: "ITC Kohenur",
+    location: "Hyderabad, India",
+    address: "Plot No. 5, Hyderabad Knowledge City Rd, Madhapur, Hyderabad, Telangana 500081",
+    description: "Rising above Hyderabad's skyline, ITC Kohenur blends refined Indian hospitality with contemporary luxury, featuring grand interiors, elevated dining, indulgent wellness experiences, and sweeping city views in the heart of HITEC City.",
+    rating: 4.9,
+    reviewCount: 2184,
+    pricePerNight: 1125,
+    images: [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800",
+      "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800"
+    ],
+    thumbnail: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=400",
+    amenities: ["Infinity Pool", "Luxury Spa", "Fitness Center", "Fine Dining", "Club Lounge", "Valet Parking", "Business Center", "Airport Transfer"],
+    featured: true,
+    rooms: [
+      { id: 701, type: "Executive Club Room", price: 1125, maxGuests: 2, beds: "1 King Bed", size: "430 sq ft", features: ["City View", "Marble Bathroom", "Club Access"] },
+      { id: 702, type: "Towers Suite", price: 1680, maxGuests: 3, beds: "1 King Bed + Sofa", size: "720 sq ft", features: ["Skyline View", "Living Area", "Premium Bath Amenities"] },
+      { id: 703, type: "Kohenur Suite", price: 2950, maxGuests: 4, beds: "2 King Beds", size: "1450 sq ft", features: ["Panoramic Views", "Private Dining Space", "Personalized Butler Service"] }
+    ]
+  },
+  {
     id: 1,
     name: "The Ritz-Carlton New York",
     location: "New York, NY",
@@ -141,30 +165,6 @@ export const hotels = [
       { id: 601, type: "Mountain View Room", price: 1100, maxGuests: 2, beds: "1 King Bed", size: "480 sq ft", features: ["Mountain View", "Fireplace", "Heated Floors"] },
       { id: 602, type: "Aspen Suite", price: 1800, maxGuests: 3, beds: "1 King Bed + Sofa", size: "900 sq ft", features: ["Panoramic Views", "Wet Bar", "Sitting Area"] },
       { id: 603, type: "Residence Suite", price: 3200, maxGuests: 6, beds: "3 King Beds", size: "2000 sq ft", features: ["Private Deck", "Full Kitchen", "Multiple Fireplaces"] }
-    ]
-  },
-  {
-    id: 7,
-    name: "Aman Tokyo",
-    location: "Tokyo, Japan",
-    address: "The Otemachi Tower, 1-5-6 Otemachi, Chiyoda-ku, Tokyo",
-    description: "A sanctuary of serenity in the heart of Tokyo, Aman Tokyo blends traditional Japanese aesthetics with contemporary luxury, offering panoramic city views and unparalleled tranquility.",
-    rating: 4.9,
-    reviewCount: 1432,
-    pricePerNight: 1400,
-    images: [
-      "https://images.unsplash.com/photo-1590073242678-70ee3fc28f8e?w=800",
-      "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800",
-      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800",
-      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
-    ],
-    thumbnail: "https://images.unsplash.com/photo-1590073242678-70ee3fc28f8e?w=400",
-    amenities: ["Spa", "Pool", "Japanese Garden", "Tea Room", "Yoga Studio", "Fine Dining", "Library", "Concierge"],
-    featured: true,
-    rooms: [
-      { id: 701, type: "Deluxe Room", price: 1400, maxGuests: 2, beds: "1 King Bed", size: "710 sq ft", features: ["City View", "Furo Bath", "Shoji Screens"] },
-      { id: 702, type: "Corner Suite", price: 2200, maxGuests: 3, beds: "1 King Bed + Sofa", size: "1200 sq ft", features: ["Dual Views", "Living Room", "Private Garden"] },
-      { id: 703, type: "Aman Suite", price: 4500, maxGuests: 4, beds: "2 King Beds", size: "2100 sq ft", features: ["360° Views", "Private Onsen", "Tea Ceremony Room"] }
     ]
   },
   {

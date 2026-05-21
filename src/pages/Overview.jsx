@@ -27,7 +27,7 @@ const CancellationModal = ({ booking, onConfirm, onCancel }) => {
               ${cancellationFee}
             </p>
             <p className="text-xs text-gray-500 mt-1">
-              ({appConfig.cancellationFeeDays} day room charge)
+              ({appConfig.cancellationFeeDays} night room charge)
             </p>
           </div>
         </div>
